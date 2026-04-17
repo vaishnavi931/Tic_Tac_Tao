@@ -1,2 +1,2 @@
 # Tic_Tac_Tao
-A simple Tic Tac Toe game built using Python. Supports two-player gameplay in the dashboard.
+A graphical Tic Tac Toe game built using Python and Pygame with sound effects and two-player gameplay.
