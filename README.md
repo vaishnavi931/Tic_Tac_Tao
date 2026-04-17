@@ -1,6 +1,8 @@
 🎮 Tic Tac Toe Game
 A graphical Tic Tac Toe game built using Python and Pygame, featuring sound effects, interactive UI, and two-player gameplay.
+
 Features
+
 🧑‍🤝‍🧑 Two-player gameplay (Player X vs Player O)
 🖱️ Mouse-based interaction
 🎨 Graphical user interface using Pygame
