@@ -34,7 +34,7 @@ Tic_Tac_Tao/
 pip install pygame
 
 2. Clone the repository:
-git clone https://github.com/your-username/Tic_Tac_Tao.git
+git clone https://github.com/vaishnavi931/Tic_Tac_Tao.git
 
 3. Navigate to the project folder:
 cd Tic_Tac_Tao
