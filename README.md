@@ -9,7 +9,8 @@ Features
 🔊 Sound effects for moves, win, and tie
 🔁 Restart option after game ends
 🏆 Automatic win and tie detection
-Technologies Used
+
+##Technologies Used
 Python
 Pygame Library
 
@@ -25,6 +26,7 @@ Tic_Tac_Tao/
 │── tieSound.wav         # Tie sound
 
 ▶️ How to Run
+
 Install Pygame: pip install pygame
 
 Clone the repository: git clone https://github.com/vaishnavi931/Tic_Tac_Tao.git
@@ -34,6 +36,7 @@ Navigate to the project folder: cd Tic_Tac_Tao
 Run the game: python main.py
 
 🎯 How to Play
+
 Click on any empty cell to place your mark.
 Player 1 uses X, Player 2 uses O.
 First player to align 3 symbols (row, column, or diagonal) wins.
