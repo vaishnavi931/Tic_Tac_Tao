@@ -10,8 +10,17 @@ Features
 Technologies Used
 Python
 Pygame Library
-Project Structure
-Tic_Tac_Tao/ │── main.py # Main game file │── board.png # Game board image │── X_Token.jpg # X token image │── O_Token.jpg # O token image │── xMusic.wav # X move sound │── oMusic.wav # O move sound │── winSound.wav # Winning sound │── tieSound.wav # Tie sound
+
+📂 Project Structure
+Tic_Tac_Tao/
+│── main.py              # Main game file
+│── board.png            # Game board image
+│── X_Token.jpg          # X token image
+│── O_Token.jpg          # O token image
+│── xMusic.wav           # X move sound
+│── oMusic.wav           # O move sound
+│── winSound.wav         # Winning sound
+│── tieSound.wav         # Tie sound
 
 ▶️ How to Run
 Install Pygame: pip install pygame
